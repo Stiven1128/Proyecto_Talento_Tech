@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="Style.css">
+</head>
+
+<body>
+
+    <header>
+
+        <nav>
+            <a href="#Prsentación">Inicio</a>
+            <a href="#Inicio">¿Que es?</a>
+            <a href="#Graficos">Graficos</a>
+            <a href="#tabulacion">Tabla</a>
+            <a href="#Calculadora">Calculadora</a>
+
+        </nav>
+
+    </header>
+
+    <section id="Presentacion" class="">
+
+        <h1>"Mi Hidro"</h1>
+        <p>Tomar agua nos da concicencia, y al tomar conciencia obtendremos agua</p>
+
+
+    </section>
+
+    <section id="Inicio" class="">
+
+        <div id="pt1">
+            <div class="cartas">
+                <h1>¿Que es la Energia Hidroeléctrica?</h1>
+
+                <p>La energía hidráulica, también conocida como energía hidroeléctrica, es aquella que se obtiene del
+                    aprovechamiento de la fuerza del agua, ya sea de ríos, cascadas o incluso mareas, para generar
+                    electricidad.
+                    Se considera una energía renovable y limpia porque no requiere la quema de combustibles fósiles y
+                    reduce
+                    las
+                    emisiones de gases de efecto invernadero.
+
+                </p>
+
+            </div>
+            <div class="cartas">
+
+                <h1>¿Cómo funciona?</h1>
+                <p>
+                    El proceso implica la construcción de infraestructuras como presas y centrales hidroeléctricas para
+                    capturar
+                    la energía potencial del agua. Esta energía se transforma en energía cinética a medida que el agua
+                    fluye
+                    a
+                    través de turbinas, que a su vez mueven generadores para producir electricidad.
+                </p>
+            </div>
+
+        </div>
+
+        <div id="pt2">
+            <div class="cartas">
+                <h1>Ventajas</h1>
+
+                <ul>
+
+                    <li>Renovable:
+                        El agua es un recurso natural que se repone constantemente a través del ciclo hidrológico.</li>
+                    <li>Limpia:
+                        No produce emisiones de gases contaminantes durante su funcionamiento.
+                    </li>
+                    <li>Escalable: Se puede adaptar a diferentes capacidades, desde pequeñas instalaciones hasta grandes
+                        centrales.</li>
+                    <li> Almacenamiento:
+                        Los embalses permiten almacenar agua para regular el suministro de energía y controlar
+                        inundaciones.</li>
+                    <li>Costo operativo bajo:
+                        Una vez construida la infraestructura, el costo de operación y mantenimiento es relativamente
+                        bajo.</li>
+
+
+
+
+
+
+                </ul>
+
+            </div>
+            <div class="cartas">
+
+                <h1>Desventajas</h1>
+                <ul>
+                    <li>Impacto ambiental:
+                        La construcción de presas puede afectar ecosistemas, desplazar comunidades y alterar el flujo
+                        natural de los ríos.</li>
+                    <li>
+                        Sequías:
+                        La disminución del caudal de los ríos por sequías puede reducir la capacidad de generación de
+                        energía.
+                    </li>
+
+                    <li>
+
+                        Alto costo inicial:
+                        La construcción de grandes infraestructuras hidroeléctricas requiere inversiones significativas.
+                    </li>
+                    <li>
+                        Dependencia de la geografía:
+                        No todas las regiones son aptas para la construcción de centrales hidroeléctricas.
+                    </li>
+
+                </ul>
+            </div>
+
+        </div>
+
+
+
+    </section>
+
+    <section id="Graficos" class="">
+
+        <h1>datos estadisticos</h1>
+
+        <div id="barra-torta">
+            <canvas id="barra" class="estandar"></canvas>
+            <canvas id="torta" class="estandar"></canvas>
+        </div>
+
+        <div id="tabulacion">
+
+            <h1>Datos historicos de enrgias en colombia</h1>
+
+            <table class="table">
+                <thead class="table-dark">
+                    <tr id="encabezado"></tr>
+                </thead>
+                <tbody id="cuerpo">
+                </tbody>
+            </table>
+
+        </div><!--fin tabulacion-->
+
+
+    </section>
+    <section id="Calculadora" class="">
+
+        <form action="" id="formulario">
+
+            <h1>Calculadora</h1>
+            <p>
+                Conocer nuestra participacion en el consumo, nos ayudara a concientizarnos acerca del impacto que
+                tenemos sobre nuestro medio al estar conectados a una fuente de energia, para ello, esta calculadora nos
+                ayudara
+                a saber cuantos Twh consumimos a partir de un promedio mensual que ingresaras en kwh.
+            </p>
+            algo
+
+            <img src="" alt="">
+            <div class="input-group mb-3">
+                <span class="input-group-text" id="basic-addon1">Kwh</span>
+                <input id="kwh" type="text" class="form-control" placeholder="Varlor de consumo en Kwh"
+                    aria-label="Username" aria-describedby="basic-addon1"
+                    onkeypress="return (event.charCode >= 48 && event.charCode <= 57)" min="1">
+            </div>
+            <button type="button" class="btn btn-success" onclick="resultado()">Calcular</button>
+
+        </form>
+
+
+    </section>
+
+    <footer>
+
+        <br>
+
+        Talento Tech Bootcam Programacion Explorador G280
+        <br>
+        Jose Stiven Rodas Beltran
+
+
+    </footer>
+
+</body>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="./Logica.js"></script>
+<!--Implementacion de libreria Sweetalert-->
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<!-- Fin implementacion de libreria Sweetalert-->
+
+</html>

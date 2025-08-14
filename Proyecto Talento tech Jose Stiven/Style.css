@@ -1,0 +1,181 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+
+nav {
+    width: 100;
+    min-height: 10vh;
+    max-height: 20vh;
+    background: linear-gradient(to bottom, rgb(60, 118, 243), rgb(69, 124, 241), rgb(82, 134, 245), white);
+    align-content: center;
+    text-align: center;
+
+    font-size: 1.5rem;
+    text-decoration: none;
+    color: aliceblue;
+
+}
+
+a {
+    margin-left: 2%;
+}
+
+#Presentacion {
+    width: 100%;
+    height: 50vh;
+
+    background-image: linear-gradient(to right, white, transparent), url('./que-tipos-de-energia-hidraulica-existen.jpg');
+
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    font-size: 2.2rem;
+    text-align: end;
+    align-content: center;
+
+    padding: 0 0 0 0;
+
+}
+
+#Inicio {
+    width: 100%;
+    text-align: center;
+    
+}
+#pt1{
+    display: flex;
+}
+#pt2{
+    display: flex;
+}
+
+.cartas {
+    width: 40%;
+    margin: 5vh 5% 0 5%;
+    padding: 2%;
+
+    border: 2px solid rgb(223, 223, 223);
+    /* offset-x | offset-y | blur-radius | spread-radius | color */
+    box-shadow: 7px 5px 7px 10px rgba(0, 0, 0, 0.2);
+
+}
+
+/* efecto de agrandado de las secciones*/
+.cartas:hover {
+    transition: 2s;
+    z-index: 2;
+    transform: scale(1.1);
+    /* offset-x | offset-y | blur-radius | spread-radius | color */
+    box-shadow: 7px 5px 7px 10px rgba(0, 0, 0, 0.2);
+
+}
+
+#Graficos {
+    margin-top: 10vh;
+    width: 90%;
+    margin-left: 5%;
+    height: 150vh;
+
+    text-align: center;
+
+    border: 2px solid rgb(223, 223, 223);
+    /* offset-x | offset-y | blur-radius | spread-radius | color */
+    box-shadow: 7px 5px 7px 10px rgba(0, 0, 0, 0.2);
+
+}
+
+#barra-torta{
+    display: flex;
+}
+
+.estandar{
+
+    max-width: 42.5%;
+
+    margin-left: 5%;
+
+    padding: 3%;
+
+    max-height: 60vh;
+
+     border: 2px solid rgb(223, 223, 223);
+    /* offset-x | offset-y | blur-radius | spread-radius | color */
+    box-shadow: 7px 5px 7px 10px rgba(0, 0, 0, 0.2);
+
+    margin-bottom: 5%;
+
+}
+
+/* efecto de agrandado de las secciones*/
+.estandar:hover {
+    transition: 2s;
+    z-index: 2;
+    transform: scale(1.1);
+    /* offset-x | offset-y | blur-radius | spread-radius | color */
+    box-shadow: 7px 5px 7px 10px rgba(0, 0, 0, 0.2);
+
+}
+
+#tabulacion{
+    margin-left: 10%;
+    width: 80%;
+    height: 60vh;
+    overflow-y:auto ;
+    margin-bottom: 2%;
+    border: solid black;
+    margin-top: 2%;
+}
+
+table{
+    border-collapse: separate;
+    border-spacing: 0;
+    width: 100%;
+}
+
+
+
+thead {
+
+    position: sticky;
+    top: 0;
+    left: 0;
+    text-align: center;
+    background-color: grey ;
+
+}
+
+th{
+    border: 1px solid black;
+    cursor: pointer;
+}
+
+tr:hover, th:hover{
+    background: rgb(162, 158, 158);
+}
+
+
+#Calculadora {
+    margin-top: 10vh;
+    width: 90%;
+    margin-left: 5%;
+    min-height: 40vh;
+    max-height: 60vh;
+
+    text-align: center;
+
+    border: 2px solid rgb(223, 223, 223);
+    /* offset-x | offset-y | blur-radius | spread-radius | color */
+    box-shadow: 7px 5px 7px 10px rgba(0, 0, 0, 0.2);
+
+}
+
+
+footer{
+    margin-top: 10%;
+    width: 100%;
+    height: 10vh;
+    background: linear-gradient(to top, rgb(60, 118, 243), rgb(69, 124, 241), rgb(82, 134, 245), white);
+    color: aliceblue;
+    text-align: center;
+}
